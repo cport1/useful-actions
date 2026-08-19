@@ -45,6 +45,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Add Reviewers](https://github.com/marketplace/actions/add-reviewers): Github action that adds Reviewers to the Pull Request.
 
+[![ai-i18n](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/ai-i18n.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/ai-i18n.yml)
+
+[ai-i18n](https://github.com/i18n-actions/ai-i18n): Github Action to automatically translate i18n files (XLIFF, JSON) using LLM providers (Anthropic, OpenAI, Ollama, AWS Bedrock), with change detection, glossary support and preservation of reviewed translations.
+
 [![App Token](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/app-token.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/app-token.yml)
 
 [App Token](https://github.com/marketplace/actions/github-app-token): Github Action to impersonate a GitHub App when `secrets.GITHUB_TOKEN`'s limitations are too restrictive and a personal access token is not suitable.
@@ -137,6 +141,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Env Vars](https://github.com/marketplace/actions/github-environment-variables-action): GitHub Action to expose useful environment variables.
 
+[![FailureMemory](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/failurememory.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/failurememory.yml)
+
+[FailureMemory](https://github.com/marketplace/actions/failurememory): GitHub Action for recurring CI failure fingerprinting and memory-backed triage so maintainers can turn repeated GitHub Actions failures into short recurrence briefs instead of re-reading the same CI noise from scratch.
+
 [![File Existence](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/file-existence.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/file-existence.yml)
 
 [File Existence](https://github.com/marketplace/actions/file-existence): Github Action to check if files exists or not.
@@ -177,9 +185,21 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [GPT Review](https://github.com/marketplace/actions/chat-gpt-code-peer-review): Github Action enabling automatic code reviewing in your repository by sending the git diff patches between a head ref and a base ref to OpenAI's API for annotation using Chat GPT (needs [OpenAi API Key](https://www.maisieai.com/help/how-to-get-an-openai-api-key-for-chatgpt)).
 
+[![Issue AI Agent](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/issue-ai-agent.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/issue-ai-agent.yml)
+
+[Issue AI Agent](https://github.com/marketplace/issue-ai-agent): GitHub Action to auto-classify, label, and reply to issues using AI (Claude/OpenAI). Detects duplicates and handles follow-up comments. BYOK.
+
 [![Manual Approval](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/manual-approval.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/manual-approval.yml)
 
 [Manual Approval](https://github.com/marketplace/actions/manual-workflow-approval): Github Action to pause a workflow and require manual approval from **one or more** approvers before continuing.
+
+[![NHS Score Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/nhs-score-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/nhs-score-check.yml)
+
+[NHS Score Check](https://github.com/marketplace/actions/nhs-agentic-readiness-check): GitHub Action to fetch a site's agentic readiness score from [Not Human Search](https://nothumansearch.ai) and fail the build if it drops below a minimum threshold. Similar in spirit to Lighthouse CI, but for AI-agent signals (`llms.txt`, `ai-plugin.json`, OpenAPI, MCP server, schema.org, AI-aware `robots.txt`). Useful as a CI guardrail so a regression in agent-readable metadata gets caught before merge.
+
+[![OutageDeck Status Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/outagedeck-status-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/outagedeck-status-check.yml)
+
+[OutageDeck Status Check](https://github.com/outagedeck/status-check): GitHub Action to check upstream cloud and SaaS status before a workflow runs, with configurable failure thresholds and reusable results for the checked provider stack.
 
 [![Paths Filter](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/paths-filter.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/paths-filter.yml)
 
@@ -232,6 +252,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 [![Stale](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/stale.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/stale.yml)
 
 [Stale](https://github.com/marketplace/actions/close-stale-issues): GitHub Action to warn and then close issues and PRs that have had no activity for a specified amount of time.
+
+[![Static Form Inspector](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/static-form-inspector.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/static-form-inspector.yml)
+
+[Static Form Inspector](https://github.com/fablgen-agent/static-form-inspector-action): GitHub Action to inspect static HTML forms for inert or placeholder actions, contact-like GET submissions, unnamed fields, and unclosed forms without making network requests.
 
 [![Super Linter](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/super-linter.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/super-linter.yml)
 
